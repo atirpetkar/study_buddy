@@ -24,8 +24,8 @@ An intelligent, personalized AI tutor that adapts to your learning style and hel
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/study-buddy-agent.git
-cd study-buddy-agent
+git clone https://github.com/atirpetkar/study_buddy.git
+cd study_buddy
 ```
 
 2. Create a virtual environment:
